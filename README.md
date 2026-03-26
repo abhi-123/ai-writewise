@@ -11,6 +11,8 @@ WriteWise AI is a lightweight full‑stack app:
 
 ---
 
+## 🌐 **Live Demo:** https://ai-writewise.vercel.app/
+
 ## ✨ Features
 
 - **One‑click message improvement** (paste → generate)
