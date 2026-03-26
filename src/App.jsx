@@ -33,7 +33,7 @@ function App() {
       setResponse(null);
       setMissingFields([]);
       setFormData({});
-      const res = await fetch("https://ai-writewise.onrender.com/" + endpoint, {
+      const res = await fetch("https://ai-writewise.onrender.com" + endpoint, {
         //http://localhost:8000
         method: "POST",
         headers: {
